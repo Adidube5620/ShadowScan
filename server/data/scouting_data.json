@@ -1,0 +1,106 @@
+{
+  "team": {
+    "teamName": "Solaris Collective",
+    "region": "NA",
+    "roster": [
+      {
+        "ign": "Volt",
+        "role": "Duelist",
+        "agentPool": ["Jett", "Neon", "Raze"]
+      },
+      {
+        "ign": "Sypha",
+        "role": "Initiator",
+        "agentPool": ["Sova", "Fade", "Skye"]
+      },
+      {
+        "ign": "Rift",
+        "role": "Controller",
+        "agentPool": ["Omen", "Viper", "Astra"]
+      },
+      {
+        "ign": "Aegis",
+        "role": "Sentinel",
+        "agentPool": ["Killjoy", "Cypher", "Chamber"]
+      },
+      {
+        "ign": "Pulse",
+        "role": "Initiator",
+        "agentPool": ["KAY/O", "Breach", "Gekko"]
+      }
+    ]
+  },
+  "matchHistory": [
+    { "matchId": "VAL-2026-001-A", "game": "VALORANT", "map": "Ascent", "opponent": "Nebula Reapers", "date": "2026-01-05", "result": "win", "score": "13-7" },
+    { "matchId": "VAL-2026-003-B", "game": "VALORANT", "map": "Haven", "opponent": "Velocity High", "date": "2026-01-08", "result": "loss", "score": "11-13" },
+    { "matchId": "VAL-2026-007-C", "game": "VALORANT", "map": "Lotus", "opponent": "Iron Mantle", "date": "2026-01-12", "result": "win", "score": "13-11" },
+    { "matchId": "VAL-2026-012-D", "game": "VALORANT", "map": "Bind", "opponent": "Spectral Legion", "date": "2026-01-15", "result": "win", "score": "13-4" },
+    { "matchId": "VAL-2026-015-E", "game": "VALORANT", "map": "Sunset", "opponent": "Apex Vanguard", "date": "2026-01-18", "result": "loss", "score": "12-14" },
+    { "matchId": "VAL-2026-019-F", "game": "VALORANT", "map": "Abyss", "opponent": "Zero Gravity", "date": "2026-01-22", "result": "win", "score": "13-9" },
+    { "matchId": "VAL-2026-022-G", "game": "VALORANT", "map": "Icebox", "opponent": "Frostbite Esports", "date": "2026-01-25", "result": "win", "score": "13-10" },
+    { "matchId": "VAL-2026-025-H", "game": "VALORANT", "map": "Split", "opponent": "Titan Protocol", "date": "2026-01-28", "result": "loss", "score": "8-13" },
+    { "matchId": "VAL-2026-028-I", "game": "VALORANT", "map": "Breeze", "opponent": "Wind Walker Clan", "date": "2026-01-31", "result": "win", "score": "13-5" },
+    { "matchId": "VAL-2026-030-J", "game": "VALORANT", "map": "Fracture", "opponent": "Chrono Trigger", "date": "2026-02-01", "result": "win", "score": "13-11" }
+  ],
+  "selectedMatchDetails": {
+    "matchId": "VAL-2026-019-F",
+    "map": "Abyss",
+    "score": "13-9",
+    "rounds": [
+      { "roundNumber": 1, "attackingTeam": "Solaris Collective", "siteHit": "A", "buyType": "Pistol", "firstBloodPlayer": "Volt", "roundWinner": "Solaris Collective", "rotationTimeSeconds": 14 },
+      { "roundNumber": 2, "attackingTeam": "Solaris Collective", "siteHit": "A", "buyType": "Eco", "firstBloodPlayer": "Volt", "roundWinner": "Solaris Collective", "rotationTimeSeconds": 18 },
+      { "roundNumber": 3, "attackingTeam": "Solaris Collective", "siteHit": "A", "buyType": "Full", "firstBloodPlayer": "Quark", "roundWinner": "Zero Gravity", "rotationTimeSeconds": 22 },
+      { "roundNumber": 4, "attackingTeam": "Solaris Collective", "siteHit": "B", "buyType": "Full", "firstBloodPlayer": "Sypha", "roundWinner": "Solaris Collective", "rotationTimeSeconds": 15 },
+      { "roundNumber": 5, "attackingTeam": "Solaris Collective", "siteHit": "A", "buyType": "Full", "firstBloodPlayer": "Volt", "roundWinner": "Solaris Collective", "rotationTimeSeconds": 12 },
+      { "roundNumber": 6, "attackingTeam": "Solaris Collective", "siteHit": "A", "buyType": "Full", "firstBloodPlayer": "Nova", "roundWinner": "Zero Gravity", "rotationTimeSeconds": 28 },
+      { "roundNumber": 7, "attackingTeam": "Solaris Collective", "siteHit": "A", "buyType": "Eco", "firstBloodPlayer": "Pulsar", "roundWinner": "Zero Gravity", "rotationTimeSeconds": 25 },
+      { "roundNumber": 8, "attackingTeam": "Solaris Collective", "siteHit": "A", "buyType": "Full", "firstBloodPlayer": "Pulse", "roundWinner": "Solaris Collective", "rotationTimeSeconds": 19 },
+      { "roundNumber": 9, "attackingTeam": "Solaris Collective", "siteHit": "Mid", "buyType": "Full", "firstBloodPlayer": "Volt", "roundWinner": "Solaris Collective", "rotationTimeSeconds": 11 },
+      { "roundNumber": 10, "attackingTeam": "Solaris Collective", "siteHit": "A", "buyType": "Full", "firstBloodPlayer": "Gluon", "roundWinner": "Zero Gravity", "rotationTimeSeconds": 30 },
+      { "roundNumber": 11, "attackingTeam": "Solaris Collective", "siteHit": "A", "buyType": "Full", "firstBloodPlayer": "Aegis", "roundWinner": "Solaris Collective", "rotationTimeSeconds": 16 },
+      { "roundNumber": 12, "attackingTeam": "Solaris Collective", "siteHit": "A", "buyType": "Full", "firstBloodPlayer": "Volt", "roundWinner": "Solaris Collective", "rotationTimeSeconds": 13 },
+      { "roundNumber": 13, "attackingTeam": "Zero Gravity", "siteHit": "B", "buyType": "Pistol", "firstBloodPlayer": "Nova", "roundWinner": "Zero Gravity", "rotationTimeSeconds": 24 },
+      { "roundNumber": 14, "attackingTeam": "Zero Gravity", "siteHit": "B", "buyType": "Eco", "firstBloodPlayer": "Rift", "roundWinner": "Solaris Collective", "rotationTimeSeconds": 21 },
+      { "roundNumber": 15, "attackingTeam": "Zero Gravity", "siteHit": "B", "buyType": "Full", "firstBloodPlayer": "Muon", "roundWinner": "Zero Gravity", "rotationTimeSeconds": 27 },
+      { "roundNumber": 16, "attackingTeam": "Zero Gravity", "siteHit": "A", "buyType": "Full", "firstBloodPlayer": "Sypha", "roundWinner": "Solaris Collective", "rotationTimeSeconds": 23 },
+      { "roundNumber": 17, "attackingTeam": "Zero Gravity", "siteHit": "B", "buyType": "Full", "firstBloodPlayer": "Quark", "roundWinner": "Zero Gravity", "rotationTimeSeconds": 17 },
+      { "roundNumber": 18, "attackingTeam": "Zero Gravity", "siteHit": "B", "buyType": "Full", "firstBloodPlayer": "Pulse", "roundWinner": "Solaris Collective", "rotationTimeSeconds": 20 },
+      { "roundNumber": 19, "attackingTeam": "Zero Gravity", "siteHit": "Mid", "buyType": "Eco", "firstBloodPlayer": "Volt", "roundWinner": "Solaris Collective", "rotationTimeSeconds": 15 },
+      { "roundNumber": 20, "attackingTeam": "Zero Gravity", "siteHit": "B", "buyType": "Full", "firstBloodPlayer": "Nova", "roundWinner": "Zero Gravity", "rotationTimeSeconds": 29 },
+      { "roundNumber": 21, "attackingTeam": "Zero Gravity", "siteHit": "B", "buyType": "Full", "firstBloodPlayer": "Volt", "roundWinner": "Solaris Collective", "rotationTimeSeconds": 14 },
+      { "roundNumber": 22, "attackingTeam": "Zero Gravity", "siteHit": "A", "buyType": "Full", "firstBloodPlayer": "Rift", "roundWinner": "Zero Gravity", "rotationTimeSeconds": 12 }
+    ],
+    "playerPerformance": [
+      { "ign": "Volt", "role": "Duelist", "kills": 24, "deaths": 15, "assists": 4, "firstDuelsTaken": 10, "firstDuelsWon": 7, "averageEntryTimeSeconds": 14.2 },
+      { "ign": "Sypha", "role": "Initiator", "kills": 18, "deaths": 14, "assists": 12, "firstDuelsTaken": 4, "firstDuelsWon": 2, "earlyRotations": 5 },
+      { "ign": "Rift", "role": "Controller", "kills": 14, "deaths": 13, "assists": 15, "firstDuelsTaken": 3, "firstDuelsWon": 2, "earlyRotations": 12 },
+      { "ign": "Aegis", "role": "Sentinel", "kills": 12, "deaths": 11, "assists": 6, "firstDuelsTaken": 2, "firstDuelsWon": 1, "earlyRotations": 3 },
+      { "ign": "Pulse", "role": "Initiator", "kills": 16, "deaths": 14, "assists": 10, "firstDuelsTaken": 3, "firstDuelsWon": 2, "earlyRotations": 8 }
+    ]
+  },
+  "aggregatedStats": {
+    "sitePreferencePercentages": {
+      "Ascent": { "A": 45, "B": 30, "Mid": 25 },
+      "Haven": { "A": 30, "B": 20, "C": 35, "Mid": 15 },
+      "Lotus": { "A": 40, "B": 20, "C": 40 },
+      "Bind": { "A": 55, "B": 35, "Teleporters": 10 },
+      "Sunset": { "A": 35, "B": 45, "Mid": 20 },
+      "Abyss": { "A": 40, "B": 40, "Mid": 20 },
+      "Icebox": { "A": 50, "B": 40, "Mid": 10 },
+      "Split": { "A": 30, "B": 30, "Mid": 40 },
+      "Breeze": { "A": 45, "B": 45, "Mid": 10 },
+      "Fracture": { "A": 33, "B": 34, "Dish": 33 }
+    },
+    "pistolRoundWinRate": 0.65,
+    "firstBloodSuccessRate": 0.58,
+    "averageRotationTimeSeconds": 18.4,
+    "mostAggressivePlayer": { "ign": "Volt", "totalFirstDuelsTaken": 104, "participationRate": 0.44 }
+  },
+  "scoutingInsights": [
+    { "type": "SITE_PREFERENCE", "description": "Solaris Collective shows a heavy 45%-55% bias towards A-site hits on Ascent and Bind. Stacking utility at A-long is recommended.", "confidence": 0.85, "impact": "HIGH" },
+    { "type": "PLAYER_AGGRESSION", "description": "Volt maintains a 44% first duel participation rate. Counter-strategy should focus on isolation traps.", "confidence": 0.92, "impact": "HIGH" },
+    { "type": "PISTOL_DOMINANCE", "description": "With a 65% pistol win rate, this team consistently secures early lead. Anti-eco protocols are critical.", "confidence": 0.78, "impact": "MEDIUM" },
+    { "type": "ROTATION_SPEED", "description": "Average rotation time of 18.4s suggests high-speed mid-round calls. Fakes are effective.", "confidence": 0.72, "impact": "MEDIUM" },
+    { "type": "FIRST_BLOOD_CONVERSION", "description": "Securing the first kill leads to a round win 58% of the time; playing for trades is essential.", "confidence": 0.81, "impact": "HIGH" }
+  ]
+}

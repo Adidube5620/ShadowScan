@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0a0a0c;
+  --color-surface: #121216;
+  --color-border: #1f1f27;
+  --color-primary: #3b82f6;
+  --color-primary-glow: #3b82f655;
+
+  --color-accent-cyan: #06b6d4;
+  --color-accent-violet: #8b5cf6;
+  --color-accent-rose: #f43f5e;
+
+  --font-sans: "Inter", sans-serif;
+
+  @keyframes glow-pulse {
+
+    0%,
+    100% {
+      opacity: 0.5;
+    }
+
+    50% {
+      opacity: 1;
+    }
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-slate-300 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-surface/80 border border-border backdrop-blur-md rounded-xl;
+  }
+
+  .glow-border {
+    @apply border-primary/30;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.1);
+  }
+
+  .btn-primary {
+    @apply px-4 py-2 bg-primary text-white rounded-lg font-medium transition-all hover:bg-primary/90 hover:scale-[1.02] active:scale-[0.98];
+  }
+
+  .animate-glow-pulse {
+    animation: glow-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+}

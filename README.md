@@ -131,6 +131,8 @@ Esports is a billion-dollar industry where **information is currency**.
 
 ## 👨💻 Developer
 **Built by:** Aditya Dubey
+
 **Hackathon:** Cloud9 × JetBrains Global Hackathon
+
 **Built with passion for esports and code.**
 
